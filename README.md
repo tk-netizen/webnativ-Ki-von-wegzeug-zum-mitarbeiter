@@ -17,7 +17,7 @@
     margin-bottom: 40px;
   }
   header img {
-    max-width: 200px;
+    max-width: 320px;
     height: auto;
   }
   figure {
