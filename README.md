@@ -70,7 +70,7 @@
 <body>
 
 <header>
-  <img src="https://webnativ.de/assets/logo-webnativ.png" alt="Webnativ Logo" />
+  <img src="image.jpeg" alt="Webnativ Logo" />
 </header>
 
 <article>
